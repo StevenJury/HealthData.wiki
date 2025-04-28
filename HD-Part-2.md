@@ -81,7 +81,8 @@ VALUES
     ('Washington', 'southwest');
 ```
 
-```select * from dbo.claimsdata2 c
+```
+select * from dbo.claimsdata2 c
 LEFT JOIN dbo.state_region_mapping m 
 ON c.region = m.region
  LEFT JOIN dbo.smokerdata s 
