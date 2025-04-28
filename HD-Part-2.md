@@ -1,6 +1,6 @@
 Now that we have our tables linked lets start by asking some questions and seeing what we can find out with out data. 
 Lets see what our total charges our by region 
-'''
+```
 SELECT 
 c.region,
     SUM(c.charges) as totalcharges
@@ -12,20 +12,21 @@ LEFT JOIN
 ON 
     c.region = s.region
 	group by c.region
-'''
+```
 ![image](https://github.com/user-attachments/assets/ed2f2220-e01e-40b1-a560-dad477c6eda0)
 
 
 Now that I am thinking about it, I dont want to enter a CTE for each query, its too messy. Lets just create a new table with our corresponding state and region. 
 
-'''
+```
 CREATE TABLE dbo.state_region_mapping (
     state VARCHAR(100),
     region VARCHAR(50)
 );
-'''
+```
 
-'''INSERT INTO dbo.state_region_mapping (state, region)
+```
+INSERT INTO dbo.state_region_mapping (state, region)
 VALUES
     ('Connecticut', 'northeast'),
     ('Maine', 'northeast'),
@@ -78,4 +79,4 @@ VALUES
     ('Hawaii', 'southwest'),
     ('Oregon', 'southwest'),
     ('Washington', 'southwest');
-'''
+```
