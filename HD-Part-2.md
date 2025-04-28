@@ -80,3 +80,11 @@ VALUES
     ('Oregon', 'southwest'),
     ('Washington', 'southwest');
 ```
+
+```select * from dbo.claimsdata2 c
+LEFT JOIN dbo.state_region_mapping m 
+ON c.region = m.region
+ LEFT JOIN dbo.smokerdata s 
+ON m.state = s.state
+WHERE Year = '1996'
+```
