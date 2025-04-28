@@ -4,6 +4,7 @@ So now we have all of our smoker data showing with a state and a matching region
 
 Lets join our claims data now. We are going to aggregate smoking data by region, so both tables have the same level of detail. Also, my claim data only includes one year, while smoker data is multiple years. To fix this. I am going to assume my claim data is from 1996 and put in a WHERE clause so we are only getting smokers data from that year. Also, since each state has a different percentage for smoker info, we are going to average it. This helps SQL understand what we are trying to tell it to do and also gives us some valuable insight on regional trends. To summarize we have our Claims data and our smoker data. Our claims data only includes regions while our smoker data included states. In order to link these together we need to tell SQL how they should be linked. In order to do that we entered a CTE for a temporary table to match states to regions. We then are GROUPING by region with an average so we only output one row of avg smoker data per region, and we enter our WHERE clause to keep data to one year.
 
+```
 WITH state_region_mapping AS (
     -- Northeast
     SELECT 'Connecticut' AS state, 'northeast' AS region UNION ALL
@@ -108,7 +109,7 @@ LEFT JOIN
     smoker_grouped s
 ON 
     c.region = s.region;
-
+```
 
 
 
