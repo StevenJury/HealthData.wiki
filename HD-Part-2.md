@@ -16,6 +16,9 @@ ON
 ![image](https://github.com/user-attachments/assets/ed2f2220-e01e-40b1-a560-dad477c6eda0)
 
 
+
+
+
 Now that I am thinking about it, I dont want to enter a CTE for each query, its too messy. Lets just create a new table with our corresponding state and region. 
 
 ```
