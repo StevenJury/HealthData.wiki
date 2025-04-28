@@ -1,5 +1,5 @@
 For this project I have two new databases. One shows healthcare charges and demographic info. The other database shows smoking statistics by location. I want to join these two databases together but looking at my columns, there are no easy primary keys to connect my data. I noticed that my one table has a region column, and my smoker table has a state column. I am going to create a temporary table to link these two columns together. I can do this by using a CTE and union to link regions and states. For example, I can link Connecticut to match with the Northeast region. 
-
+```
 WITH state_region_mapping AS (
     -- Northeast
     SELECT 'Connecticut' AS state, 'northeast' AS region UNION ALL
@@ -73,3 +73,4 @@ JOIN
 ON 
     s.State = m.state;
 
+```
