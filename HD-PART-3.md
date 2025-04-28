@@ -46,3 +46,10 @@ ORDER BY
     region,
     smoker_status;
 ```
+
+
+![image](https://github.com/user-attachments/assets/e3fd3df5-e09f-420d-b676-8094cc8a0efa)
+
+
+
+As we can see smoking status has a pretty big correlation with charges.
